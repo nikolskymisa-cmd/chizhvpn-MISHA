@@ -40,3 +40,4 @@ Telegram-бот VPN-сервиса ChizhVPN на **Python 3.10 + aiogram v3**, �
 sudo -u vpnbot /opt/vpnbot/deploy/deploy.sh staging
 sudo systemctl status vpnbot-staging --no-pager -l
 sudo journalctl -u vpnbot-staging -n 120 --no-pager -o cat
+test from Misha
