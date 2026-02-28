@@ -41,3 +41,5 @@ sudo -u vpnbot /opt/vpnbot/deploy/deploy.sh staging
 sudo systemctl status vpnbot-staging --no-pager -l
 sudo journalctl -u vpnbot-staging -n 120 --no-pager -o cat
 test from Misha
+
+ЕЩЕ ОДНИ ИЗМЕНЕНИЯ
